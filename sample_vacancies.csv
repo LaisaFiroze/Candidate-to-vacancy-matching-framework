@@ -1,0 +1,9 @@
+vacancy_id,required_skills,sector,borough,start_by_days,transport_required
+V001,"forklift,manual handling",Logistics & Warehousing,Barking and Dagenham,10,0
+V002,"care certificate,manual handling",Social Care,Newham,5,0
+V003,"customer service,cash handling",Retail,Newham,3,0
+V004,"admin,excel",Admin & Office,Redbridge,14,0
+V005,"warehouse,fork lift licence",Logistics & Warehousing,Waltham Forest,7,1
+V006,"it support",IT & Digital,Newham,0,0
+V007,"food hygiene,customer service",Hospitality,Newham,3,0
+V008,"customer service,telephony",Customer Service,Barking and Dagenham,7,0

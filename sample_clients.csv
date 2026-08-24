@@ -1,0 +1,11 @@
+client_id,skills,sector_experience,borough,available_from_days,has_own_transport
+CL001,"customer service,cash handling",Retail,Newham,0,0
+CL002,"forklift,manual handling",Logistics & Warehousing,Barking and Dagenham,7,1
+CL003,"care certificate,first aid",Social Care,Newham,0,0
+CL004,"admin,data entry,excel",Admin & Office,Redbridge,14,0
+CL005,"food hygiene,customer service",Hospitality,Newham,0,1
+CL006,"warehouse,fork lift licence",Logistics & Warehousing,Waltham Forest,0,1
+CL007,"care experience,manual handling",Social Care,Redbridge,7,0
+CL008,"it support,troubleshooting",IT & Digital,Newham,0,1
+CL009,"retail,visual merchandising",Retail,Waltham Forest,0,0
+CL010,"customer service,telephony",Customer Service,Barking and Dagenham,0,0

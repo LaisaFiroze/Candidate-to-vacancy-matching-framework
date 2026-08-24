@@ -1,0 +1,63 @@
+vacancy_id,client_id,score,matched_skills,is_near_miss
+V001,CL002,100.0,"forklift, manual handling",False
+V001,CL007,40.0,manual handling,True
+V001,CL006,35.0,-,True
+V001,CL010,30.0,-,True
+V001,CL001,15.0,-,True
+V001,CL003,15.0,-,True
+V001,CL005,15.0,-,True
+V001,CL008,15.0,-,True
+V001,CL009,15.0,-,True
+V002,CL003,75.0,care certificate,False
+V002,CL007,45.0,manual handling,True
+V002,CL001,30.0,-,True
+V002,CL005,30.0,-,True
+V002,CL008,30.0,-,True
+V002,CL002,25.0,manual handling,True
+V002,CL006,15.0,-,True
+V002,CL009,15.0,-,True
+V002,CL010,15.0,-,True
+V003,CL001,100.0,"cash handling, customer service",False
+V003,CL005,55.0,customer service,True
+V003,CL010,40.0,customer service,True
+V003,CL009,35.0,-,True
+V003,CL003,30.0,-,True
+V003,CL008,30.0,-,True
+V003,CL006,15.0,-,True
+V004,CL004,100.0,"excel, admin",False
+V004,CL007,30.0,-,True
+V004,CL001,15.0,-,True
+V004,CL002,15.0,-,True
+V004,CL003,15.0,-,True
+V004,CL005,15.0,-,True
+V004,CL006,15.0,-,True
+V004,CL008,15.0,-,True
+V004,CL009,15.0,-,True
+V004,CL010,15.0,-,True
+V005,CL006,100.0,"fork lift licence, warehouse",False
+V005,CL002,35.0,-,True
+V005,CL005,15.0,-,True
+V005,CL008,15.0,-,True
+V006,CL008,100.0,it support,False
+V006,CL001,30.0,-,True
+V006,CL003,30.0,-,True
+V006,CL005,30.0,-,True
+V006,CL006,15.0,-,True
+V006,CL009,15.0,-,True
+V006,CL010,15.0,-,True
+V007,CL005,100.0,"food hygiene, customer service",False
+V007,CL001,55.0,customer service,True
+V007,CL010,40.0,customer service,True
+V007,CL003,30.0,-,True
+V007,CL008,30.0,-,True
+V007,CL006,15.0,-,True
+V007,CL009,15.0,-,True
+V008,CL010,100.0,"telephony, customer service",False
+V008,CL001,40.0,customer service,True
+V008,CL005,40.0,customer service,True
+V008,CL002,30.0,-,True
+V008,CL003,15.0,-,True
+V008,CL006,15.0,-,True
+V008,CL007,15.0,-,True
+V008,CL008,15.0,-,True
+V008,CL009,15.0,-,True
